@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "897008302996",
+    "project_id": "swiftrun-c5bb0",
+    "storage_bucket": "swiftrun-c5bb0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897008302996:android:7aadd63ee17365f031ed81",
+        "android_client_info": {
+          "package_name": "com.swiftrun.customer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "897008302996-ccpa2o8qii94hh6ilarheq0tv0ldlprg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.swiftrun.customer",
+            "certificate_hash": "e088c2f763e52634a1f8d22235c09693f0124650"
+          }
+        },
+        {
+          "client_id": "897008302996-qdqgtnve37kgadj1qvpn5kq0u9fu8ok7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.swiftrun.customer",
+            "certificate_hash": "4c458a8f33f26421a2d4abd2a3093b28319e8e9c"
+          }
+        },
+        {
+          "client_id": "897008302996-cg646o38luo6qd3356kai8arueue4jti.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBl07hHW_cWwL1-wKxZYrqsbq7jyUmlWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "897008302996-cg646o38luo6qd3356kai8arueue4jti.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
